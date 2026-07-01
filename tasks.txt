@@ -1,0 +1,3 @@
+Wash dishes, High, true
+Study, High, false
+Go to campus, low, false
